@@ -1,5 +1,3 @@
-### arrayToObject
-
 This utility converts an array to an object. To use it, pass the array and an _optional_ the desired field name to be injected into the object keys (Array keys are numbers starting with `0`).
 
 ### Example
