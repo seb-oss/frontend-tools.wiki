@@ -18,7 +18,7 @@ console.log(result);
     item2: { first: 5, second: 6 },
 }
 ```
-
+### Properties
 | Param | Type | Description |
 |------ | ---- | ----------- |
 | array | Array<any> | The target array |
