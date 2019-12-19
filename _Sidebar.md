@@ -1,8 +1,27 @@
 [Cookie Storage](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage)
 * [setItem](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#method-setitem)
+  * [Example](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#example)
+  * [Output](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#output)
+  * [Properties](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#properties)
+  * [Footnotes](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#footnotes)
 * [getItem](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#method-getitem)
-* removeItem
-* clear
-* keys
-* key
-* length
+  * [Example](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#example-1)
+  * [Output](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#output-1)
+  * [Properties](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#properties-1)
+* [removeItem](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#method-removeitem)
+  * [Example](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#example-2)
+  * [Output](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#output-2)
+  * [Properties](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#properties-2)
+* [clear](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#method-clear)
+  * [Example](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#example-3)
+  * [Output](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#output-3)
+* [keys](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#method-keys)
+  * [Example](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#example-4)
+  * [Output](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#output-4)
+* [key](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#method-key)
+  * [Example](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#example-5)
+  * [Output](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#output-5)
+  * [Properties](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#properties-3)
+* [length](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#getter-method-length)
+  * [Example](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#example-6)
+  * [Output](https://github.com/sebgroup/frontend-tools/wiki/cookieStorage#output-6)
