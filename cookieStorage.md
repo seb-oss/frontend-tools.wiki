@@ -3,6 +3,7 @@ This utility helps to manage cookie storage. To use it, construct a new `CookieS
 > - [setItem](#method-setitem)
 > - [getItem](#method-getitem)
 > - [removeItem](#method-removeitem)
+> - [hasItem](#method-hasitem)
 > - [clear](#method-clear)
 > - [keys](#method-keys)
 > - [key](#method-key)
