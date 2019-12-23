@@ -1,5 +1,5 @@
 This utility helps to manage cookie storage. To use it, construct a new `CookieStorage`. 
-> This utility consists of 7 methods:
+> This utility consists of 8 methods:
 > - [setItem](#method-setitem)
 > - [getItem](#method-getitem)
 > - [removeItem](#method-removeitem)
