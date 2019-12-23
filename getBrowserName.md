@@ -1,4 +1,4 @@
-This utility get the name of the current browser.
+This utility gets the name of the current browser.
 
 ### Example
 ```typescript
