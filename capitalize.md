@@ -4,12 +4,7 @@ Capitalize as the name implies takes a word/string and convert it to a PascalCas
 ```typescript
 const word = "pascalCase";
 const result = capitalize(word);
-console.log(result);
-```
-
-### Output
-```console
-PascalCase
+console.log(result); // Output: PascalCase
 ```
 
 ### Properties
