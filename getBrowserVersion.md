@@ -1,4 +1,4 @@
-This utility get the version of the current browser.
+This utility gets the version of the current browser.
 
 ### Example
 ```typescript
