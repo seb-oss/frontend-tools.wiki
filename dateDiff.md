@@ -16,4 +16,4 @@ console.log(result);
 |------ | ---- | ----------- |
 | firstDate | Date | First date |
 | secondDate | Date | Second date to be compared against |
-| range | moment.DurationInputArg2 | Difference return unit, example: `months \| seconds \| h \| m \| y`
+| range | moment.DurationInputArg2 | Difference return unit, example: `months \| seconds \| h \| m \| y` |
