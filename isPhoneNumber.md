@@ -1,4 +1,4 @@
-This utility check if a **phone number** is valid.
+This utility checks if a **phone number** is valid.
 
 ### Example
 ```typescript
