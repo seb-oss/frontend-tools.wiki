@@ -1,4 +1,4 @@
-This utility check if the current browser is **FireFox**.
+This utility checks if the current browser is **FireFox**.
 
 ### Example
 ```typescript
