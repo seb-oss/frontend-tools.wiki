@@ -1,4 +1,4 @@
-This utility check if an email is valid.
+This utility checks if an **email** is valid.
 
 ### Example
 ```typescript
