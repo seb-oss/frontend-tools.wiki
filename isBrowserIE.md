@@ -1,4 +1,4 @@
-This utility check if the current browser is **Internet Explorer**.
+This utility checks if the current browser is **Internet Explorer**.
 
 ### Example
 ```typescript
