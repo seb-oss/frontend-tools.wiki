@@ -1,4 +1,4 @@
-This utility check if the current browser is Chrome.
+This utility check if the current browser is **Chrome**.
 
 ### Example
 ```typescript
