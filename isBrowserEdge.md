@@ -1,4 +1,4 @@
-This utility check if the current browser is **Edge**.
+This utility checks if the current browser is **Edge**.
 
 ### Example
 ```typescript
