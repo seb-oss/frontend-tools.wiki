@@ -1,4 +1,4 @@
-This utility check if a string is empty.
+This utility checks if a variable is **empty**.
 
 ### Example
 ```typescript
