@@ -3,11 +3,7 @@ This utility verifies a password strength.
 ### Example
 ```typescript
 const result = isStrongPassword("Ju2t3hBqXJ4ydWE");
-console.log(result);
-```
-### Output
-```console
-true
+console.log(result); // true
 ```
 ### Properties
 | Param | Type | Description |
