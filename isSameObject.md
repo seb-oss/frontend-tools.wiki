@@ -5,11 +5,7 @@ This utility compares two objects and return true if both objects are **equal**.
 const obj1= { a: "c" };
 const obj2 = { a: "c" };
 const result = isSameObject(obj1, obj2 );
-console.log(result);
-```
-### Output
-```console
-true
+console.log(result); // true
 ```
 ### Properties
 | Param | Type | Description |
