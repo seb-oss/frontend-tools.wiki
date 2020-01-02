@@ -3,11 +3,7 @@ This utility inserts a class into the body tag to disable overflow to avoid back
 ### Example
 ```typescript
 toggleBodyOverflow(true);
-console.log(document.body.classList.contains("overflow-hidden"));
-```
-### Output
-```console
-true
+console.log(document.body.classList.contains("overflow-hidden")); // true
 ```
 ### Properties
 | Param | Type | Description |
