@@ -4,16 +4,12 @@ This helper function takes a string, compare and validate whether it has fall wi
 ```typescript
 const str = "stringLength"
 const result1 = checkStringLength(str, 3, 6);
-console.log(result1);
+console.log(result1); // false
 
 const result12 = checkStringLength(str, 3, 10);
-console.log(result2);
+console.log(result2); // true
 ```
-### Output
-```console
-false
-true
-```
+
 ### Properties
 | Param | Type | Description |
 |------ | ---- | ----------- |
