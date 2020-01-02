@@ -1,27 +1,35 @@
 This utility helps to manage cookie storage. To use it, construct a new `CookieStorage`. 
 > This utility consists of 8 methods:
 > - [setItem](#method-setitem)
+>   - [Example](#example)
+>   - [Properties](#properties)
+>   - [Footnotes](#footnotes)
 > - [getItem](#method-getitem)
+>   - [Example](#example-1)
+>   - [Properties](#properties-1)
 > - [removeItem](#method-removeitem)
+>   - [Example](#example-2)
+>   - [Properties](#properties-2)
 > - [hasItem](#method-hasitem)
+>   - [Example](#example-3)
+>   - [Properties](#properties-3)
 > - [clear](#method-clear)
+>   - [Example](#example-4)
 > - [keys](#method-keys)
+>   - [Example](#example-5)
 > - [key](#method-key)
+>   - [Example](#example-6)
+>   - [Properties](#properties-4)
 > - [length](#getter-method-length)
+>   - [Example](#example-7)
 ## Method: setItem
 To set desired item to cookie storage
 ### Example
 ```typescript
 // to set item to cookie storage
 const cookieStorage: CookieStorage = new CookieStorage();
-console.log(cookieStorage.setItem("cookieKey", "cookieValue"));
-console.log(document.cookie);
-```
-
-### Output
-```console
-true
-"cookieKey=cookieValue"
+console.log(cookieStorage.setItem("cookieKey", "cookieValue")); // true
+console.log(document.cookie); // "cookieKey=cookieValue"
 ```
 
 ### Properties
@@ -52,12 +60,7 @@ To get item with specific key from cookie storage. If key is invalid or not foun
 ```typescript
 // to get item from cookie storage
 const cookieStorage: CookieStorage = new CookieStorage();
-console.log(cookieStorage.getItem("cookieKey"));
-```
-
-### Output
-```console
-"cookieValue"
+console.log(cookieStorage.getItem("cookieKey")); // "cookieValue"
 ```
 
 ### Properties
@@ -71,14 +74,8 @@ To remove item with specific key from cookie storage. If key is invalid or not f
 ```typescript
 // to remove item from cookie storage
 const cookieStorage: CookieStorage = new CookieStorage();
-console.log(cookieStorage.removeItem("cookieKey"));
-console.log(document.cookie);
-```
-
-### Output
-```console
-true
-"cookieKey=; max-age=-1"
+console.log(cookieStorage.removeItem("cookieKey")); // true
+console.log(document.cookie); // "cookieKey=; max-age=-1"
 ```
 
 ### Properties
@@ -92,12 +89,7 @@ To check if cookie storage consists of key passed. If key passed is one of the r
 ```typescript
 // to remove item from cookie storage
 const cookieStorage: CookieStorage = new CookieStorage();
-console.log(cookieStorage.hasItem("cookieKey"));
-```
-
-### Output
-```console
-true
+console.log(cookieStorage.hasItem("cookieKey")); // true
 ```
 
 ### Properties
@@ -112,12 +104,7 @@ To clear cookie storage.
 // to clear cookie storage
 const cookieStorage: CookieStorage = new CookieStorage();
 cookieStorage.clear();
-console.log(document.cookie);
-```
-
-### Output
-```console
-myCookie=; max-age=-1
+console.log(document.cookie); // "myCookie=; max-age=-1"
 ```
 
 ## Method: keys
@@ -126,12 +113,7 @@ To retrieve list of keys in cookie storage.
 ```typescript
 // to retrieve list of keys from cookie storage
 const cookieStorage: CookieStorage = new CookieStorage();
-console.log(cookieStorage.keys());
-```
-
-### Output
-```console
-["myCookie"]
+console.log(cookieStorage.keys()); // ["myCookie"]
 ```
 
 ## Method: key
@@ -140,12 +122,7 @@ To retrieve key at certain index from cookie storage. Method will return `undefi
 ```typescript
 // to retrieve specific key from cookie storage
 const cookieStorage: CookieStorage = new CookieStorage();
-console.log(cookieStorage.key(0));
-```
-
-### Output
-```console
-myCookie
+console.log(cookieStorage.key(0)); // "myCookie"
 ```
 
 ### Properties
@@ -159,10 +136,5 @@ To length of list of keys in cookie storage.
 ```typescript
 // to retrieve list of keys from cookie storage
 const cookieStorage: CookieStorage = new CookieStorage();
-console.log(cookieStorage.length);
-```
-
-### Output
-```console
-1
+console.log(cookieStorage.length); // 1
 ```
