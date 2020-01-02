@@ -3,11 +3,7 @@ This utility checks if an **email** is valid.
 ### Example
 ```typescript
 const result = isEmail("thisismyemail@email.com");
-console.log(result);
-```
-### Output
-```console
-true
+console.log(result); // true
 ```
 ### Properties
 | Param | Type | Description |
