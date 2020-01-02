@@ -10,14 +10,14 @@ This utility helps to manage storage. To use it, construct a new `StorageManagem
 >   - [Example](#example-2)
 >   - [Properties](#properties-2)
 > - [clear](#method-clear)
->   - [Example](#example-4)
+>   - [Example](#example-3)
 > - [keys](#method-keys)
->   - [Example](#example-5)
+>   - [Example](#example-4)
 > - [key](#method-key)
->   - [Example](#example-6)
->   - [Properties](#properties-4)
+>   - [Example](#example-5)
+>   - [Properties](#properties-3)
 > - [length](#getter-method-length)
->   - [Example](#example-7)
+>   - [Example](#example-6)
 ## Method: setItem
 To set desired item to storage
 ### Example
