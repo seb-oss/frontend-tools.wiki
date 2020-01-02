@@ -4,11 +4,7 @@ This utility modifies a date by either adding or subtracting a certain range.
 ```typescript
 const date = new Date("2019-10-27");
 const result = modifyDate(date, 28, "SUBTRACT", "Year");
-console.log(result);
-```
-### Output
-```console
-Sun Oct 27 1991 00:00:00 GMT+0800 (Malaysia Time)
+console.log(result); // "Sun Oct 27 1991 00:00:00 GMT+0800 (Malaysia Time)"
 ```
 ### Properties
 | Param | Type | Description |
