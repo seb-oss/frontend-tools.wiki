@@ -4,11 +4,7 @@ This utility reformats any date string to any desired format. To use it, pass a 
 ```typescript
 const date = "22/12/2019";
 const result = formatDate(date, "dd/mm/yyyy", "yyyy-mm-dd");
-console.log(result);
-```
-### Output
-```console
-"2019-12-22"
+console.log(result); // "2019-12-22"
 ```
 ### Properties
 | Param | Type | Description |
