@@ -4,12 +4,9 @@ This utility sets hour, minute, second and millisecond of a `Date` object to **z
 ```typescript
 const date = new Date("December 17, 1995 03:24:00");
 const result = clearTime(date);
-console.log(result.toLocaleString());
+console.log(result.toLocaleString()); // "12/17/1995, 12:00:00 AM"
 ```
-### Output
-```console
-"12/17/1995, 12:00:00 AM"
-```
+
 ### Properties
 | Param | Type | Description |
 |------ | ---- | ----------- |
