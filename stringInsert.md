@@ -3,11 +3,7 @@ This utility inserts values into a string.
 ### Example
 ```typescript
 const result = stringInsert("this is a @stationery@.", { stationery: "pencil" });
-console.log(result);
-```
-### Output
-```console
-this is a pencil.
+console.log(result); // "this is a pencil."
 ```
 ### Properties
 | Param | Type | Description |
