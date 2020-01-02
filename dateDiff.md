@@ -5,12 +5,9 @@ This utility compares and returns the difference between two dates. To use it, p
 const date1 = new Date("December 17, 2019");
 const date2 = new Date("December 17, 1995");
 const result = dateDiff(date1, date2, "year");
-console.log(result);
+console.log(result); // 24
 ```
-### Output
-```console
-24
-```
+
 ### Properties
 | Param | Type | Description |
 |------ | ---- | ----------- |
