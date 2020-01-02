@@ -3,11 +3,7 @@ This utility checks if a variable is **empty**.
 ### Example
 ```typescript
 const result = isEmpty({});
-console.log(result);
-```
-### Output
-```console
-true
+console.log(result); // true
 ```
 ### Properties
 | Param | Type | Description |
