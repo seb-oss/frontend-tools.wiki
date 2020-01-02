@@ -1,5 +1,5 @@
 This utility helps to manage storage. To use it, construct a new `StorageManagement` with one of the StorageManagementType `LOCAL | SESSION | COOKIE`. 
-> This utility consists of 8 methods:
+> This utility consists of 7 methods:
 > - [setItem](#method-setitem)
 >   - [Example](#example)
 >   - [Properties](#properties)
