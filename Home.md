@@ -9,7 +9,7 @@ npm install @sebgroup/frontend-tools
 
 ### Basic usage
 ```typescript
-import { deepCopy } from "@sebgroup/fronted-tools";
+import { deepCopy } from "@sebgroup/fronted-tools/deepCopy";
 
 const myObj = { a: 1, b: "two", c: new Date() }
 const newObj = deepCopy(myObj);
