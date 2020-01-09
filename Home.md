@@ -6,3 +6,12 @@ This is a library of front-end utilities that can be used in any project regardl
 ```terminal
 npm install @sebgroup/frontend-tools
 ```
+
+### Basic usage
+```typescript
+import { deepCopy } from "@sebgroup/fronted-tools";
+
+const myObj = { a: 1, b: "two", c: new Date() }
+const newObj = deepCopy(myObj);
+
+```
