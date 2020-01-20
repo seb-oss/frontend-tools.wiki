@@ -1,4 +1,4 @@
-This helper function takes a string, compare and validate whether it has fall within a certain range length-wise. Given the min and max lengths, the function returns true if the length is greater than the min and lessthan equal the max, false otherwise.
+This helper function takes a string, compare and validate whether its length falls within a certain range length-wise. Given the min and max lengths, the function returns true if the length is greater than the min and less than the max, false otherwise.
 
 ### Example
 ```typescript
