@@ -10,25 +10,24 @@ const formValidator = new FormValidator<MyInterface>(obj)
     .validate();
 ```
 
-and then you can use the output error object with any library framework you like. And then use `formValidator.getErrors()` to retreive the errors.
+and then you can use the output error object with any library framework you like. And then use `formValidator.getErrors()` to retrieve the errors.
 
 > This utility consists of the following methods:
 >
 > -   [addValidation](#method-addValidation)
 >     -   [Example](#example)
 >     -   [Properties](#properties)
->     -   [Footnotes](#footnotes)
+>     -   [Validation types](#validation-types)
+>     -   [Validation specs](#validation-specs)
 > -   [addCustomValidation](#method-addCustomValidation)
 >     -   [Example](#example-1)
 >     -   [Properties](#properties-1)
-> -   [getErrors](#method-getErrors)
->     -   [Example](#example-2)
->     -   [Properties](#properties-2)
-> -   [getError](#method-getError)
->     -   [Example](#example-3)
->     -   [Properties](#properties-3)
+>     -   [Validation Errors](#validation-errors)
+>     -   [Custom validation error and specs](#custom-validation-error-and-specs)
 > -   [validate](#method-validate)
->     -   [Example](#example-4)
+> -   [getErrors](#method-getErrors)
+> -   [getError](#method-getError)
+>     -   [Properties](#properties-2)
 
 ---
 
@@ -106,10 +105,10 @@ const validator = new FormValidator<ObjInterface>(obj).addCustomValidation(
 
 ### Properties
 
-| Param       | Type                    | Description                                                                                 |
-| ----------- | ----------------------- | ------------------------------------------------------------------------------------------- |
-| errorFields | `Array<keyof T>`        | The field(s) where the error will be displayed in                                           |
-| validator   | `() => ModelFieldError` | The custom validation method that returns an error object of type `ModelFieldError`         |
+| Param       | Type                    | Description                                                                         |
+| ----------- | ----------------------- | ----------------------------------------------------------------------------------- |
+| errorFields | `Array<keyof T>`        | The field(s) where the error will be displayed in                                   |
+| validator   | `() => ModelFieldError` | The custom validation method that returns an error object of type `ModelFieldError` |
 
 ### Validation Errors
 
@@ -119,8 +118,8 @@ const validator = new FormValidator<ObjInterface>(obj).addCustomValidation(
 | `"invalidDate"`        | The value is not a valid date object                                                                                                         |
 | `"invalidEmail"`       | The value is not a valid email address                                                                                                       |
 | `"weakPassword"`       | The value is a weak password                                                                                                                 |
-| `"beforeMinDate"`      | The date occured before the minimum date specified in the `specs` (`minDate`)                                                                |
-| `"afterMaxDate"`       | The date occured after the maximum date specified in the `specs` (`maxDate`)                                                                 |
+| `"beforeMinDate"`      | The date occurred before the minimum date specified in the `specs` (`minDate`)                                                                |
+| `"afterMaxDate"`       | The date occurred after the maximum date specified in the `specs` (`maxDate`)                                                                 |
 | `"lessThanMinLength"`  | The length of the string value is less than the minimum length specified in the `specs` (`minLength`)                                        |
 | `"moreThanMaxLength"`  | The length of the string value exceeds the maximum length specified in the `specs` (`maxLength`)                                             |
 | `"lessThanMinValue"`   | The numeric value is less than the minimum value specified in the `specs` (`minValue`)                                                       |
@@ -140,7 +139,10 @@ validator.addCustomValidation(
     ["dateB"],
     (): ModelFieldError<ExtraValidationErrors, ExtraValidationSpecs> => {
         if (model.withdrawAmount > model.balance) {
-            return { errorCode: "moreThanDependencyValue", specs: { dependencyValue: model.balance } };
+            return {
+                errorCode: "moreThanDependencyValue",
+                specs: { dependencyValue: model.balance }
+            };
         } else {
             return null;
         }
@@ -148,7 +150,46 @@ validator.addCustomValidation(
 );
 ```
 
-When you retreive the error from the validator you can enable intellisense when you define the returned value like this:
+When you retrieve the error from the validator you can enable IntelliSense when you define the returned value like this:
+
 ```typescript
-const errors: ModelFieldError<ExtraValidationErrors, ExtraValidationSpecs> = validator.getErrors();
+const errors: ModelFieldError<
+    ExtraValidationErrors,
+    ExtraValidationSpecs
+> = validator.getErrors();
 ```
+
+---
+
+## Method: validate
+
+Initiate the validation process after all validation criteria have been added and ready to be validated. `validator.validate()`
+
+---
+
+## Method: getErrors
+
+Retreive the validation result as an object that resembles the original model. For example:
+```typescript
+const validator = new FormValidator<{ first: string, second: number }>(model).validate().getErrors();
+/** This returns the following:
+ * {
+ *     first: {}, // validation result of type ModelFieldError 
+ *     second: {}, // validation result of type ModelFieldError 
+ * }
+ */
+```
+
+---
+
+## Method: getError
+
+Retreive the validation result of a single field of the model. The returned value is an object of type `ModelFieldError`.
+
+### Properties
+
+| Param | Type      | Description                       |
+| ----- | --------- | --------------------------------- |
+| name  | `keyof T` | The name of the field to retrieve |
+
+---
