@@ -19,8 +19,8 @@ generate-api -i swagger/url -g typescript-axios -p withSeparateModelsAndApi=fals
 | Option                      | Description                                                    | Example of usage                                     |
 | ------------------------------| ---------------------------------------------------------------| -----------------------------------------------------------|
 | openapiTemplate                 | generate code with openapi default templates<sup>[1](#optionFootnote1)</sup>                | `generate-api -i swagger/url -g typescript-axios --openapiTemplate` |
-| disableDirClean                 | disable removing of output folder when generating code       | `generate-api -i swagger/url -g typescript-axios --disableDirClean |
-| disableMock                     | disable mock from generating when generating code            | `generate-api -i swagger/url -g typescript-axios --disableMock |
+| disableDirClean                 | disable removing of output folder when generating code       | `generate-api -i swagger/url -g typescript-axios --disableDirClean` |
+| disableMock                     | disable mock from generating when generating code            | `generate-api -i swagger/url -g typescript-axios --disableMock` |
 | baseUrl<sup>[2](#optionFootnote2)</sup>         | base url of SEB default templates                              | `generate-api -i swagger/url -g typescript-axios --baseUrl https://baseurl` |
 | interceptorPath<sup>[3](#optionFootnote3)</sup> | insert custom interceptor in code generated with `sebTemplate` | `generate-api generate -i swagger/url --interceptorPath @customPath/interceptor` |
 | configPath<sup>[4](#optionFootnote4)</sup>      | insert custom config in code generated with `sebTemplate`      | `generate-api -i swagger/url -g typescript-axios --configPath CustomConfigPath` |
