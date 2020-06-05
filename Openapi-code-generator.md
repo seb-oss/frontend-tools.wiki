@@ -3,7 +3,7 @@ To use the command directly in the terminal, please install our package globally
 
 Alternatively, they can define the script in package.json:
 ```
-"generate:api" : "generate-api generate ..."
+"generate:api" : "generate-api -i swaggerUrl -g typescript-axios"
 ```
 and execute `npm run generate:api` to generate code.
 
@@ -12,21 +12,21 @@ Generally, the options available are similar to existing [openapi-generator tool
 
 ```
 // Example of usage of extra options for typescript-axios generator
-generate-api generate -i swagger/url -p withSeparateModelsAndApi=true,withInterfaces=true
+generate-api -i swagger/url -g typescript-axios -p withSeparateModelsAndApi=false,withInterfaces=true
 ```
 
 ### Customs options for `generate` command in our library ###
 | Option                      | Description                                                    | Example of usage                                     |
 | ------------------------------| ---------------------------------------------------------------| -----------------------------------------------------------|
-| sebTemplate                 | generate code with SEB default templates <sup>[1](#optionFootnote1)</sup>          | `generate-api generate -i swagger/url --sebTemplate` |
-| baseUrl<sup>[2](#optionFootnote2)</sup>         | base url of SEB default templates                              | `generate-api generate -i swagger/url --baseUrl https://baseurl --sebTemplate` |
-| interceptorName<sup>[3](#optionFootnote3)</sup> | insert custom interceptor in code generated with `sebTemplate` | `generate-api generate -i swagger/url --interceptorName CustomInterceptorName --interceptorPath @customPath/interceptor --sebTemplate` |
-| interceptorPath<sup>[3](#optionFootnote3)</sup> | insert custom interceptor in code generated with `sebTemplate` | `generate-api generate -i swagger/url --interceptorName CustomInterceptorName --interceptorPath @customPath/interceptor --sebTemplate` |
-| configName<sup>[4](#optionFootnote4)</sup>      | insert custom config in code generated with `sebTemplate`      | `generate-api generate -i swagger/url --interceptorName CustomInterceptorName --interceptorPath @customPath/interceptor --configName CustomConfig --configPath CustomConfigPath --sebTemplate` |
-| configPath<sup>[4](#optionFootnote4)</sup>      | insert custom config in code generated with `sebTemplate`      | `generate-api generate -i swagger/url --interceptorName CustomInterceptorName --interceptorPath @customPath/interceptor --configName CustomConfig --configPath CustomConfigPath --sebTemplate` |
+| openapiTemplate                 | generate code with openapi default templates<sup>[1](#optionFootnote1)</sup>                | `generate-api -i swagger/url -g typescript-axios --openapiTemplate` |
+| disableDirClean                 | disable removing of output folder when generating code       | `generate-api -i swagger/url -g typescript-axios --disableDirClean |
+| disableMock                     | disable mock from generating when generating code            | `generate-api -i swagger/url -g typescript-axios --disableMock |
+| baseUrl<sup>[2](#optionFootnote2)</sup>         | base url of SEB default templates                              | `generate-api -i swagger/url -g typescript-axios --baseUrl https://baseurl` |
+| interceptorPath<sup>[3](#optionFootnote3)</sup> | insert custom interceptor in code generated with `sebTemplate` | `generate-api generate -i swagger/url --interceptorPath @customPath/interceptor` |
+| configPath<sup>[4](#optionFootnote4)</sup>      | insert custom config in code generated with `sebTemplate`      | `generate-api -i swagger/url -g typescript-axios --configPath CustomConfigPath` |
 
 #### Footnotes ####
-<a name="optionFootnote1">Note 1</a>: currently only support for `typescript-axios` generator
+<a name="optionFootnote1">Note 1</a>: If not specified, SEB template will be used by default. For SEB templates, currently only support for `typescript-axios` generator
 
 <a name="optionFootnote2">Note 2</a>: if baseUrl is not passed, the default URL with being the base URL of swagger URL, if the URL is not valid, http://localhost will be the baseUrl
 
