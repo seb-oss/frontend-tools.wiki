@@ -1,4 +1,7 @@
-This utility checks if a **phone number** is valid.
+This utility checks if a **phone number** is valid. It validates numbers to be
+
+- [X] At least 4 digits long
+- [X] Not exceeding 15 digits
 
 ### Example
 ```typescript
