@@ -2,17 +2,13 @@ This utility reformats any date string to any desired format. To use it, pass a 
 
 ### Example
 ```typescript
-const date = "22/12/2019";
-const result = formatDate(date, "dd/mm/yyyy", "yyyy-mm-dd");
-console.log(result); // "2019-12-22"
+const date = "7/22/2019";
+const result = formatDate(date);
+console.log(result); // returns "22 juli 2022" as it's using Swedish locale by default
 ```
 ### Properties
 | Param | Type | Description |
 |------ | ---- | ----------- |
-| date| Date \| string | The date object or string to be formatted |
-| inputFormat | string | The format of the date needs to be reformatted.<sup>1</sup> |
-| outputFormat | string | The format that the date is going to be formatted to. |
-| locale | moment.LocaleSpecifier | date locale |
-
-### Footnotes
-1. Having an input format is critial to insure accuracy. Eg, passing `01-10-2019` might be interpreted as `Jan 10` or `Oct 01` based on locale
+| date | `Date` \| `string` | The date object or string to be formatted |
+| format | `Intl.DateTimeFormatOptions` | The output format. Default is `{ day: 'numeric', month: 'long', year: 'numeric' }` |
+| locale | `string` | The locale. Default is `sv-SE` |
