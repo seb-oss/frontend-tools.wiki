@@ -22,7 +22,7 @@ generate-api -i swagger/url -g typescript-axios -p withSeparateModelsAndApi=fals
 | disableDirClean                 | disable removing of output folder when generating code       | `generate-api -i swagger/url -g typescript-axios --disableDirClean` |
 | disableMock                     | disable mock from generating when generating code            | `generate-api -i swagger/url -g typescript-axios --disableMock` |
 | baseUrl<sup>[2](#optionFootnote2)</sup>         | base url of SEB default templates                              | `generate-api -i swagger/url -g typescript-axios --baseUrl https://baseurl` |
-| withCustomInterceptors<sup>[3](#optionFootnote3)</sup> | insert custom interceptor in code generated with `sebTemplate` | `generate-api generate -i swagger/url --withCustomInterceptor` |
+| withCustomInterceptors<sup>[3](#optionFootnote3)</sup> | insert custom interceptor in code generated with `sebTemplate` | `generate-api generate -i swagger/url --withCustomInterceptors` |
 | withCustomConfigs<sup>[4](#optionFootnote4)</sup>      | insert custom config in code generated with `sebTemplate`      | `generate-api -i swagger/url -g typescript-axios --withCustomConfigs` |
 
 #### Footnotes ####
